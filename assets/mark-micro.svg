@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-label="Tatii Studio">
+  <rect width="24" height="24" rx="5" fill="#211611"/>
+  <g stroke="#E0C394" stroke-width="2" fill="none" stroke-linecap="round">
+    <path d="M4 6Q4 3 7 3H16M11 3V10M11 15V17"/>
+    <path d="M15 7C12 4 7 6 7 9C7 13 17 12 17 17C17 21 10 22 7 19"/>
+    <path d="M16 11 21 5M4 21 8 16" stroke-width="1.6"/>
+  </g>
+</svg>

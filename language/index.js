@@ -1,0 +1,1 @@
+if(new URLSearchParams(location.search).get("lang")!=="es"){let t;try{t=localStorage.getItem("tatii.language")}catch{}let a=[t,...navigator.languages,navigator.language].map(e=>e?.split("-")[0]).find(e=>["ru","en","es"].includes(e));a&&a!=="es"&&location.replace("./"+a+".html"+location.search+location.hash)}

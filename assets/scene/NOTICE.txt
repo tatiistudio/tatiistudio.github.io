@@ -1,0 +1,9 @@
+Mannequin mesh derived from Google GNM Body v4_0, Copyright 2026 Google LLC.
+https://huggingface.co/google/gnm-v4/blob/main/v4_0/gnm_body.npz
+https://github.com/google/GNM
+Licensed under Apache License 2.0, see LICENSE-GNM.txt.
+Modified for Tatii Studio. Fitted body, face, expression and reference pose.
+body.bin stores one bind mesh (37,105 vertices, 74,000 triangles) and its
+original nonzero skinning weights. rest.json stores the control skeleton,
+the twist mapping for the 88 deformation joints, pose and scalp samples.
+The statistical model archive and shape bases are not distributed.

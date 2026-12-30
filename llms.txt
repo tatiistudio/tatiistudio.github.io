@@ -1,0 +1,117 @@
+# Tatii Studio
+
+> Custom tailoring for women, children and special occasions in Buenos Aires. Request a consultation with Tatiana through the website.
+
+## Canonical sources
+
+- [Current price lists, eligible options, translations, service terms and calculation rules](./catalog.json)
+- [Argentine Spanish](./index.html?lang=es#servicios)
+- [Russian](./ru.html#servicios)
+- [English](./en.html#servicios)
+
+Resolve all links relative to this document. Keep any GitHub Pages project directory. Read categories[id].models[key] for the starting USD price and eligible options, categories[id].extras for percentages, translations[locale] for descriptions and inclusions, and terms[locale] for the complete service terms.
+
+## Build a link for a client
+
+Use the matching language page, with pick=category.model:flags,category.model. The colon is optional for an item without flags. A bare category selects all its models. Use exact case, no duplicate IDs. Prefer a few alternatives. Do not add their prices together. Use &view=all to highlight choices in the complete list. Omit it for a focused selection.
+
+Flags per model are l = length, i = lining, f = fabric, m = matching. For children f combines fabric and pattern matching. For eligible child garments only, append at most one band (s up to 122 cm, t 128–152 cm, q outside the listed ranges). Omit the band when unknown. Never guess a fit, extra or size. Use only the allowed flags listed below. Unknown options are skipped with a warning.
+
+USD starting price for tailoring only. null means personal quote. Only apply listed options. Each eligible extra is a [low, high] percentage of the base once. 50% of estimated tailoring, rounded half up to cents. Materials are separate. Indicative only. Confirm combined options, fittings, materials and payment with Tatiana. The link always displays current prices. It is neither a booking nor an agreed quote. Never put measurements, names, phone numbers, arbitrary amounts or messages in a link. Never send anything automatically.
+
+Display currency is independent of language. Use USD by default, or append &currency=ARS for an approximate equivalent in Argentine pesos. Supported values for currency are USD and ARS. Dólar blue venta for illustration. Show compra and venta, with update time. Whole units, approximate. Payment currency and rate require agreement. Use USD when the feed is unavailable or older than 48 hours.
+
+## Examples
+
+- [Open selection](./ru.html?pick=mujer.sundress:li,fiesta.lined&currency=ARS)
+- [Open selection](./en.html?pick=infantil.dayDress:it,infantil.family&view=all)
+- [Open selection](./index.html?lang=es&pick=fiesta,mujer.linedBlazer)
+
+## Stable IDs and permitted flags
+
+### Womenswear · `mujer`
+
+- `mujer.sundress` Dresses and sundresses · Simple summer dress, straight, A-line or with straps (lifm)
+- `mujer.dayDress` Dresses and sundresses · Day dress, shirt dress, wrap or loose fit (lifm)
+- `mujer.officeDress` Dresses and sundresses · Business dress, sheath, blazer or fitted style with princess seams, vent and lining (lfm)
+- `mujer.waistDress` Dresses and sundresses · Waist-seam dress with a circle, half-circle, pleated or gathered skirt (lifm)
+- `mujer.silkSlip` Dresses and sundresses · Bias-cut silk or satin slip dress (lim)
+- `mujer.cocktail` Dresses and sundresses · Cocktail or evening dress with a complex cut, delicate fabrics or draping (lm)
+- `mujer.mini` Skirts · Mini (ifm)
+- `mujer.midi` Skirts · Straight, A-line or half-circle midi (ifm)
+- `mujer.maxi` Skirts · Maxi (ifm)
+- `mujer.skirt` Skirts · Complex cut with lining, pleats, yoke, pockets or wrap front (lfm)
+- `mujer.shorts` Trousers and shorts · Simple or waistband shorts or Bermudas (ifm)
+- `mujer.palazzo` Trousers and shorts · Loose or palazzo trousers without a fly, with a waistband or elastic (ifm)
+- `mujer.trousers` Trousers and shorts · Classic fitted trousers with a fly, pockets and waistband (fm)
+- `mujer.tailoredTrousers` Trousers and shorts · Lined or complex trousers with pleats, turn-ups or intricate pockets (fm)
+- `mujer.tank` Tops, blouses and shirts · Basic silk, viscose or linen top or tank with facing or lining (m)
+- `mujer.blouse` Tops, blouses and shirts · Simple blouse (fm)
+- `mujer.shirt` Tops, blouses and shirts · Classic shirt with a collar stand, cuffs and placket (fm)
+- `mujer.detailedShirt` Tops, blouses and shirts · Blouse or shirt with tucks, flounces or intricate sleeves (fm)
+- `mujer.vest` Jackets, waistcoats and light outerwear · Unlined tailored waistcoat (fm)
+- `mujer.linedVest` Jackets, waistcoats and light outerwear · Lined tailored waistcoat with welt pockets (fm)
+- `mujer.blazer` Jackets, waistcoats and light outerwear · Unlined jacket or blazer with finely bound inner seams (fm)
+- `mujer.linedBlazer` Jackets, waistcoats and light outerwear · Classic lined jacket or blazer (fm)
+- `mujer.trench` Jackets, waistcoats and light outerwear · Light trench or mid-season coat with lining, without insulation (fm)
+- `mujer.jumpsuit` Jumpsuits and sets · Day jumpsuit (ifm)
+- `mujer.suit` Jumpsuits and sets · Summer or linen set, top or shirt with shorts, trousers or skirt (fm)
+- `mujer.vestSuit` Jumpsuits and sets · Suit with a lined waistcoat and classic trousers or skirt (fm)
+- `mujer.homePants` Loungewear and sleepwear · Loose trousers or shorts with a waistband or elastic (fm)
+- `mujer.nightdress` Loungewear and sleepwear · Silk, viscose or cotton nightdress (lm)
+- `mujer.kimono` Loungewear and sleepwear · Kimono or lightweight wrap robe with a belt (lfm)
+- `mujer.pajamas` Loungewear and sleepwear · Pajama set, top or shirt with shorts or trousers (fm)
+- `mujer.robe` Loungewear and sleepwear · Elaborate or boudoir robe, long, lined or with decorative trim (fm)
+
+### Eveningwear · `fiesta`
+
+- `fiesta.slip` Dresses · Maxi slip dress
+- `fiesta.cocktail` Dresses · Simple cocktail dress
+- `fiesta.unlined` Dresses · Unlined evening dress with fine seam finishes
+- `fiesta.lined` Dresses · Lined evening dress
+- `fiesta.civil` Dresses · Civil ceremony or minimalist wedding dress
+- `fiesta.evening` Dresses · Elaborate evening or party dress with soft draping, princess seams or a distinctive cut
+- `fiesta.mini` Occasion skirts · Mini
+- `fiesta.midi` Occasion skirts · Midi
+- `fiesta.maxi` Occasion skirts · Maxi
+- `fiesta.skirt` Occasion skirts · Elaborate occasion skirt with soft draping, flounces or a distinctive fit
+- `fiesta.top` Tops, blouses and sets · Evening top
+- `fiesta.blouse` Tops, blouses and sets · Dressy blouse
+- `fiesta.jumpsuit` Tops, blouses and sets · Evening jumpsuit
+- `fiesta.suit` Tops, blouses and sets · Occasion set, top with skirt or trousers
+
+### Childrenswear · `infantil`
+
+- `infantil.sundress` Day dresses and sundresses · Sundress or simple summer dress (lif[s|t|q])
+- `infantil.dayDress` Day dresses and sundresses · Day dress (lif[s|t|q])
+- `infantil.waistDress` Day dresses and sundresses · Waist-seam dress (lif[s|t|q])
+- `infantil.schoolDress` Day dresses and sundresses · School dress or pinafore (if[s|t|q])
+- `infantil.lined` Party and special occasion dresses · Lined party dress (lf[s|t|q])
+- `infantil.layers` Party and special occasion dresses · Dress with a layered skirt (lif[s|t|q])
+- `infantil.formal` Party and special occasion dresses · Elaborate party dress (lif[s|t|q])
+- `infantil.muslin` Newborn and christening · Three muslin swaddles
+- `infantil.blanket` Newborn and christening · Going-home blanket or bunting
+- `infantil.christening` Newborn and christening · Classic christening gown (f)
+- `infantil.longChristening` Newborn and christening · Deluxe or long christening gown (f)
+- `infantil.bonnet` Newborn and christening · Lace cap or bonnet
+- `infantil.booties` Newborn and christening · Lace booties
+- `infantil.towel` Newborn and christening · Christening cloth
+- `infantil.skirt` Skirts · Simple skirt (lif[s|t|q])
+- `infantil.circle` Skirts · Circle or half-circle skirt (lif[s|t|q])
+- `infantil.tutu` Skirts · Full tutu (f[s|t|q])
+- `infantil.shorts` Trousers, shorts and jumpsuits · Shorts, culottes or loose trousers (f[s|t|q])
+- `infantil.trousers` Trousers, shorts and jumpsuits · Classic or school trousers (if[s|t|q])
+- `infantil.rompers` Trousers, shorts and jumpsuits · Day jumpsuit (if[s|t|q])
+- `infantil.formalRompers` Trousers, shorts and jumpsuits · Party jumpsuit (if[s|t|q])
+- `infantil.tee` Tops, blouses and shirts · Basic top, T-shirt or tank (f[s|t|q])
+- `infantil.blouse` Tops, blouses and shirts · Day or school blouse (f[s|t|q])
+- `infantil.shirt` Tops, blouses and shirts · Classic shirt (f[s|t|q])
+- `infantil.formalBlouse` Tops, blouses and shirts · Party blouse (f[s|t|q])
+- `infantil.summerSet` Sets and matching outfits · Summer or muslin set (f[s|t|q])
+- `infantil.suit` Sets and matching outfits · Two-piece party outfit (f[s|t|q])
+- `infantil.family` Sets and matching outfits · Mother and daughter, personal quote for both garments
+- `infantil.nightdress` Loungewear and sleepwear · Nightdress (lf[s|t|q])
+- `infantil.pajamas` Loungewear and sleepwear · Pajama set (f[s|t|q])
+- `infantil.kimono` Loungewear and sleepwear · Kimono robe (lf[s|t|q])
+- `infantil.smock` School uniform · Custom guardapolvo or pintorcito, a dress-based school smock with tailored fit and finish (f[s|t|q])
+- `infantil.accessories` Children’s accessories · Fabric accessories, decorations, bags and party accessories
