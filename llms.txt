@@ -15,15 +15,15 @@ Resolve all links relative to this document. Keep any GitHub Pages project direc
 
 Use the matching language page, with pick=category.model:flags,category.model. The colon is optional for an item without flags. A bare category selects all its models. Use exact case, no duplicate IDs. Prefer a few alternatives. Do not add their prices together. Use &view=all to highlight choices in the complete list. Omit it for a focused selection.
 
-Flags per model are l = length, i = lining, f = fabric, m = matching. For children f combines fabric and pattern matching. For eligible child garments only, append at most one band (s up to 122 cm, t 128–152 cm, q outside the listed ranges). Omit the band when unknown. Never guess a fit, extra or size. Use only the allowed flags listed below. Unknown options are skipped with a warning.
+Flags per model are l = length, i = lining, f = fabric, m = matching, p = personal, d = details, c = couture, a = advice, x = complexMatch, h = decor, v = visit. For children f combines fabric and pattern matching. For eligible child garments only, append at most one band (s up to 122 cm, t 128–152 cm, q outside the listed ranges). Omit the band when unknown. Never guess a fit, extra or size. Use only the allowed flags listed below. For womenswear choose at most one of d/c, i/a and m/x. Items with incompatible flags are skipped with a warning.
 
-USD starting price for tailoring only. null means personal quote. Only apply listed options. Each eligible extra is a [low, high] percentage of the base once. 50% of estimated tailoring, rounded half up to cents. Materials are separate. Indicative only. Confirm combined options, fittings, materials and payment with Tatiana. The link always displays current prices. It is neither a booking nor an agreed quote. Never put measurements, names, phone numbers, arbitrary amounts or messages in a link. Never send anything automatically.
+USD starting price for tailoring only. null means personal quote. Only listed options apply. Use at most one member of each exclusive group. extras are [low, high] percentages of the base once. fixed values are USD ranges. Add separate fees only after the tailoring deposit. Exclude onRequest from numbers and explicitly name every pending item. Remote XS–XL by default. p for bespoke with fittings. Select extra work only beyond the named design. No rush fees. Without i or a the base has facings, no lining. l requests a length quote. x needs review (up to 20%). v is one shopping trip. All estimates are provisional. Confirm format, lining and extras with Tatiana. Tailoring in cents = base × (100 + sum of percentages) + 100 × fixed tailoring USD. Compute lower and upper bounds separately. 50% of estimated tailoring, rounded half up to cents. Materials are separate. Indicative only. Confirm combined options, fittings, materials and payment with Tatiana. The link always displays current prices. It is neither a booking nor an agreed quote. Never put measurements, names, phone numbers, arbitrary amounts or messages in a link. Never send anything automatically.
 
 Display currency is independent of language. Use USD by default, or append &currency=ARS for an approximate equivalent in Argentine pesos. Supported values for currency are USD and ARS. Dólar blue venta for illustration. Show compra and venta, with update time. Whole units, approximate. Payment currency and rate require agreement. Use USD when the feed is unavailable or older than 48 hours.
 
 ## Examples
 
-- [Open selection](./ru.html?pick=mujer.sundress:li,fiesta.lined&currency=ARS)
+- [Open selection](./ru.html?pick=mujer.sundress:pd,fiesta.lined&currency=ARS)
 - [Open selection](./en.html?pick=infantil.dayDress:it,infantil.family&view=all)
 - [Open selection](./index.html?lang=es&pick=fiesta,mujer.linedBlazer)
 
@@ -31,37 +31,40 @@ Display currency is independent of language. Use USD by default, or append &curr
 
 ### Womenswear · `mujer`
 
-- `mujer.sundress` Dresses and sundresses · Simple summer dress, straight, A-line or with straps (lifm)
-- `mujer.dayDress` Dresses and sundresses · Day dress, shirt dress, wrap or loose fit (lifm)
-- `mujer.officeDress` Dresses and sundresses · Business dress, sheath, blazer or fitted style with princess seams, vent and lining (lfm)
-- `mujer.waistDress` Dresses and sundresses · Waist-seam dress with a circle, half-circle, pleated or gathered skirt (lifm)
-- `mujer.silkSlip` Dresses and sundresses · Bias-cut silk or satin slip dress (lim)
-- `mujer.cocktail` Dresses and sundresses · Cocktail or evening dress with a complex cut, delicate fabrics or draping (lm)
-- `mujer.mini` Skirts · Mini (ifm)
-- `mujer.midi` Skirts · Straight, A-line or half-circle midi (ifm)
-- `mujer.maxi` Skirts · Maxi (ifm)
-- `mujer.skirt` Skirts · Complex cut with lining, pleats, yoke, pockets or wrap front (lfm)
-- `mujer.shorts` Trousers and shorts · Simple or waistband shorts or Bermudas (ifm)
-- `mujer.palazzo` Trousers and shorts · Loose or palazzo trousers without a fly, with a waistband or elastic (ifm)
-- `mujer.trousers` Trousers and shorts · Classic fitted trousers with a fly, pockets and waistband (fm)
-- `mujer.tailoredTrousers` Trousers and shorts · Lined or complex trousers with pleats, turn-ups or intricate pockets (fm)
-- `mujer.tank` Tops, blouses and shirts · Basic silk, viscose or linen top or tank with facing or lining (m)
-- `mujer.blouse` Tops, blouses and shirts · Simple blouse (fm)
-- `mujer.shirt` Tops, blouses and shirts · Classic shirt with a collar stand, cuffs and placket (fm)
-- `mujer.detailedShirt` Tops, blouses and shirts · Blouse or shirt with tucks, flounces or intricate sleeves (fm)
-- `mujer.vest` Jackets, waistcoats and light outerwear · Unlined tailored waistcoat (fm)
-- `mujer.linedVest` Jackets, waistcoats and light outerwear · Lined tailored waistcoat with welt pockets (fm)
-- `mujer.blazer` Jackets, waistcoats and light outerwear · Unlined jacket or blazer with finely bound inner seams (fm)
-- `mujer.linedBlazer` Jackets, waistcoats and light outerwear · Classic lined jacket or blazer (fm)
-- `mujer.trench` Jackets, waistcoats and light outerwear · Light trench or mid-season coat with lining, without insulation (fm)
-- `mujer.jumpsuit` Jumpsuits and sets · Day jumpsuit (ifm)
-- `mujer.suit` Jumpsuits and sets · Summer or linen set, top or shirt with shorts, trousers or skirt (fm)
-- `mujer.vestSuit` Jumpsuits and sets · Suit with a lined waistcoat and classic trousers or skirt (fm)
-- `mujer.homePants` Loungewear and sleepwear · Loose trousers or shorts with a waistband or elastic (fm)
-- `mujer.nightdress` Loungewear and sleepwear · Silk, viscose or cotton nightdress (lm)
-- `mujer.kimono` Loungewear and sleepwear · Kimono or lightweight wrap robe with a belt (lfm)
-- `mujer.pajamas` Loungewear and sleepwear · Pajama set, top or shirt with shorts or trousers (fm)
-- `mujer.robe` Loungewear and sleepwear · Elaborate or boudoir robe, long, lined or with decorative trim (fm)
+- `mujer.sundress` Dresses and sundresses · Simple sundress or summer dress, straight, A-line or with straps (lifmpdcaxhv)
+- `mujer.dayDress` Dresses and sundresses · Everyday wrap or loose-fitting dress (lifmpdcaxhv)
+- `mujer.silkSlip` Dresses and sundresses · Bias-cut silk or satin slip dress (limpdcaxhv)
+- `mujer.shirtDress` Dresses and sundresses · Shirt dress with collar, button placket and cuffs (lifmpdcaxhv)
+- `mujer.waistDress` Dresses and sundresses · Waist-seam dress with a full-circle, half-circle, pleated or gathered skirt (lifmpdcaxhv)
+- `mujer.officeDress` Dresses and sundresses · Office dress, sheath or blazer style with facings (lifmpdcaxhv)
+- `mujer.panelDress` Dresses and sundresses · Panelled day dress with shaped seams and signature finishes (lifmpdcaxhv)
+- `mujer.cocktail` Dresses and sundresses · Cocktail or evening dress with complex cut, delicate fabric and draping (limpdcaxhv)
+- `mujer.mini` Skirts · Mini or knee-length skirt (lifmpdcaxhv)
+- `mujer.midi` Skirts · Midi skirt (lifmpdcaxhv)
+- `mujer.maxi` Skirts · Maxi skirt (lifmpdcaxhv)
+- `mujer.skirt` Skirts · Detailed skirt with pleats, yoke, pockets or wrap and a neat inside finish (lifmpdcaxhv)
+- `mujer.shorts` Trousers and shorts · Simple shorts or Bermudas, plain or with a waistband (lifmpdcaxhv)
+- `mujer.palazzo` Trousers and shorts · Loose trousers or palazzos with waistband or soft drawstring (lifmpdcaxhv)
+- `mujer.trousers` Trousers and shorts · Classic fitted trousers with fly, pockets and waistband (lifmpdcaxhv)
+- `mujer.tailoredTrousers` Trousers and shorts · Detailed trousers with tucks, turn-ups or intricate pockets (lifmpdcaxhv)
+- `mujer.tank` Tops, blouses and shirts · Basic top or tank with facings (lifmpdcaxhv)
+- `mujer.blouse` Tops, blouses and shirts · Simple blouse (lifmpdcaxhv)
+- `mujer.shirt` Tops, blouses and shirts · Classic shirt with collar stand, cuffs and placket (lifmpdcaxhv)
+- `mujer.detailedShirt` Tops, blouses and shirts · Detailed blouse or shirt with tucks, flounces or statement sleeves (lifmpdcaxhv)
+- `mujer.vest` Jackets, waistcoats and light outerwear · Tailored waistcoat with facings and an easy fit (lifmpdcaxhv)
+- `mujer.linedVest` Jackets, waistcoats and light outerwear · Tailored waistcoat with welt pockets and a neat inside finish (lifmpdcaxhv)
+- `mujer.blazer` Jackets, waistcoats and light outerwear · Light jacket or blazer with bound seams (lifmpdcaxhv)
+- `mujer.linedBlazer` Jackets, waistcoats and light outerwear · Classic jacket or blazer with a clean finish, lining extra (lifmpdcaxhv)
+- `mujer.trench` Jackets, waistcoats and light outerwear · Light trench or mid-season coat without insulation, neatly finished (lifmpdcaxhv)
+- `mujer.jumpsuit` Jumpsuits and sets · Everyday jumpsuit (lifmpdcaxhv)
+- `mujer.suit` Jumpsuits and sets · Summer or linen set with top or shirt and shorts, trousers or skirt (lifmpdcaxhv)
+- `mujer.vestSuit` Jumpsuits and sets · Suit with a neatly finished waistcoat and classic trousers or skirt (lifmpdcaxhv)
+- `mujer.homePants` Loungewear and sleepwear · Loose lounge trousers or shorts with waistband or drawstring (lifmpdcaxhv)
+- `mujer.nightdress` Loungewear and sleepwear · Silk, viscose or cotton nightdress (limpdcaxhv)
+- `mujer.kimono` Loungewear and sleepwear · Kimono robe or light wrap robe with a belt (lifmpdcaxhv)
+- `mujer.pajamas` Loungewear and sleepwear · Pyjama set with top or shirt and shorts or trousers (lifmpdcaxhv)
+- `mujer.robe` Loungewear and sleepwear · Long detailed robe or boudoir robe with signature finishes (lifmpdcaxhv)
+- `mujer.other` Other designs · Other / custom request
 
 ### Eveningwear · `fiesta`
 
